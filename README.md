@@ -13,7 +13,7 @@ A desktop application developed with **C# and Windows Forms**, designed to manag
 The application provides product management, advanced search filters, and database integration with SQL Server.
 
 <p align="center">
-  <img src="screenshots/catalog-manager-overview.png" alt="Catalog Manager Preview" width="850" />
+  <img src="screenshots/catalog-manager.png" alt="Catalog Manager Preview" width="850" />
 </p>
 
 ---

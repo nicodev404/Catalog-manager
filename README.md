@@ -1,81 +1,84 @@
+# Catalog Manager
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-8B5CF6?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-8B5CF6?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows_Forms-8B5CF6?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-8B5CF6?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visual_Studio-8B5CF6?style=flat-square&logo=visualstudio&logoColor=white" />
+</p>
 
-# 🖥️ Catalog Manager
+A desktop application developed with **C# and Windows Forms**, designed to manage products and organize an inventory catalog.
 
-### Desktop Inventory Management Application
+The application provides product management, advanced search filters, and database integration with SQL Server.
 
-A desktop application developed with **C# and Windows Forms**, designed to manage products, organize inventory and perform advanced searches.
-
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-</div>
-
----
-
-## 📸 Preview
-
-![Catalog Manager](screenshots/catalog-manager.png)
+<p align="center">
+  <img src="screenshots/catalog-manager-overview.png" alt="Catalog Manager Preview" width="850" />
+</p>
 
 ---
 
-## ✨ Features
+## Features
 
-- **Product Management:** Create, view, update and delete products.
-- **Quick Search:** Find products easily by name.
-- **Advanced Filters:** Search using specific criteria.
-- **Product Details:** View information about each item.
-- **Database Integration:** Store and manage data with SQL Server.
+- Product management (CRUD operations).
+- Quick search by product name.
+- Advanced product filters.
+- Detailed product information.
+- SQL Server database integration.
+- Desktop graphical user interface.
 
----
+## Technologies
 
-## 🏗️ Project Structure
+| Technology | Purpose |
+|---|---|
+| C# | Programming language |
+| .NET Framework | Application framework |
+| Windows Forms | Desktop UI |
+| SQL Server | Database |
+| Visual Studio | Development environment |
+| OOP | Programming paradigm |
 
-The application is organized into separate projects:
+## Project Structure
+
+The application is organized into three separate projects:
 
 | Project | Description |
-|---------|-------------|
-| **App Final** | Windows Forms user interface |
-| **Control** | Business logic and data access |
-| **Model** | Domain entities and models |
+|---|---|
+| App Final | Windows Forms user interface |
+| Control | Business logic and data access |
+| Model | Domain entities and data models |
+
+## Getting Started
+
+### Requirements
+
+- Visual Studio.
+- Compatible .NET Framework version.
+- SQL Server.
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nicodev404/Catalog-manager.git
+```
+
+Open the solution file:
+
+```text
+TPFinalNivel2_CarranzaFabricio.sln
+```
+
+Configure the SQL Server database connection.
+
+Set **App Final** as the startup project and run the application using `F5`.
 
 ---
 
-## 🛠️ Technologies
+## Author
 
-- C# / .NET
-- Windows Forms
-- SQL Server
-- Visual Studio
-- Object-Oriented Programming (OOP)
+**NicoDev**
 
----
-
-## 🚀 Getting Started
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/nicodev404/Catalog-manager.git
-   ```
-
-2. Open the `.sln` file in Visual Studio.
-3. Configure the SQL Server database connection.
-4. Set the Windows Forms project as the startup project.
-5. Run the application using `F5`.
-
-> **Note:** A local SQL Server database configuration is required.
-
----
-
-<div align="center">
-
-### 👨‍💻 Developed by nicodev404
-
-[GitHub Profile](https://github.com/nicodev404)
-
-</div>
-
+[GitHub](https://github.com/nicodev404)
 

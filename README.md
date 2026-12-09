@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/.NET-8B5CF6?style=flat-square&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Windows_Forms-8B5CF6?style=flat-square&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL_Server-8B5CF6?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio-8B5CF6?style=flat-square&logo=visualstudio&logoColor=white" />
 </p>
 
 A desktop application developed with **C# and Windows Forms**, designed to manage products and organize an inventory catalog.
